@@ -1,0 +1,16 @@
+
+.herobaneer_bg {
+    .home_top_part {
+        height: 600px;
+        &.inner_banner{
+              .animated_video {
+                        bottom: -150px;
+            video{
+                transform: rotateZ(1deg);
+      width: 130%;
+            }
+        }
+        }
+      
+}
+    }

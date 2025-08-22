@@ -1,0 +1,75 @@
+
+
+
+
+.work_process {
+  .grey_box {
+    padding: 100px 0;
+    background: #F5F8F6;
+    border-radius: 16px;
+    overflow: hidden;
+
+    .row.mt_80 {
+      // display: flex;
+      // align-items: flex-start;
+      // gap: 40px;
+
+      .sidebar {
+        // flex: 0 0 25%;
+        // max-width: 25%;
+
+        .work_categorys {
+          position: sticky;
+          top: 100px;
+          height: calc(100vh - 120px);   // makes it scrollable
+          overflow-y: auto;
+          list-style: none;
+          padding-left: 0;
+          margin: 0;
+          display: flex;
+          flex-direction: column;
+
+          li {
+            margin-bottom: 20px;
+
+            a {
+              display: block;
+              text-decoration: none;
+              color: rgba(10, 10, 10, 0.5);
+              transition: color 0.3s ease;
+
+              &.active,
+              &:hover {
+                font-weight: bold;
+                color: #333;
+              }
+            }
+          }
+        }
+      }
+
+      .right-pane {
+        // flex: 1;
+        // max-width: 100%;
+        // max-height: calc(100vh - 150px);
+        // overflow-y: auto;
+        // scroll-behavior: smooth;
+      }
+    }
+  }
+}
+
+// Optional: anchor scroll offset fix
+#discover, #strategy, #design, #build, #test, #support {
+  scroll-margin-top: 60px;
+}
+
+// Optional: scrollbar styling
+.work_categorys::-webkit-scrollbar {
+  width: 5px;
+}
+
+.work_categorys::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}

@@ -1,0 +1,110 @@
+  
+
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  max-width: 100%;
+  width: 100%;
+  font-family: 'So:hne';
+  color: $text;
+  display: flex;
+  flex-direction: column;
+  gap: $gap_16;
+  background-color: #ffffff; /* Fill: White */
+  border-radius: 16px;       /* Rounded corners */
+  padding: 24px 18px;             /* Adjust as needed */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Drop shadow */
+  border: 1px solid rgba(0, 0, 0, 0.1);       /* Stroke: inside */
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+    &::after{
+      bottom: -50px;
+      right: -50px;
+      width: 116px;
+  height: 116px;
+  background-color: #8EADD5; /* Light blue color from Figma */
+  border-radius: 50%;        /* Make it a circle */
+  filter: blur(60px);       /* Heavy blur from Figma (189.28) */
+  position: absolute;        /* So you can place it behind the card */
+  z-index: 0;                /* Behind the card */
+  opacity: 1; 
+  content: " "; 
+    }
+
+  .card-title {
+    display: flex;
+    align-items: center;
+    gap: $gap_8;
+    font-weight: 700;
+
+    color: $text;
+
+    .title-icon {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      color: #9c27b0; /* purple color */
+      margin-right: 20px;
+    }
+
+    h3 {
+         font-weight: 500;
+      font-size:$body_20;
+      color: $text;
+      font-weight: 500;
+    }
+  }
+
+  .card-subtitle {
+    font-size: $body_16;
+   color: $text;
+     font-weight: 400;
+         margin-left:0;
+          line-height: normal;
+      font-size: 16px;
+  }
+
+  
+  .card-content {
+    h4 {
+     font-size: $body_16;
+     font-weight: 700;
+      margin-bottom: 12px;
+      color: $text;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+
+      li {
+        display: flex;
+        align-items: center;
+        gap: $gap_10;
+        font-weight: 400;
+        font-size: $body_16;
+        color: $text;
+        margin-bottom: 12px;
+
+        .check-wrapper {
+          background-color: $service; /* purple circle background */
+          color: $white-8; /* white tick */
+          border-radius: 50%;
+          width: 20px;
+          height: 20px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-shrink: 0;
+          font-weight: bold;
+          .check-icon {
+            font-size: $body_12;
+          }
+        }
+      }
+    }
+  }
+}

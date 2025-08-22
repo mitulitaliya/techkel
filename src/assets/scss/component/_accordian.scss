@@ -1,0 +1,33 @@
+.accordian{
+    .border-b{
+        border-bottom: 1px solid rgba($color: #000000, $alpha: 0.10) !important;
+        padding: 20px 0px;
+        button{
+        background-color: transparent !important;
+        padding: 0px !important;
+        font-size: 22px;
+        color: rgba($color: #000000, $alpha: 0.50);
+       
+        span{
+             font-weight: 500 !important;
+        }
+        &.active{
+            span{
+                 color:#985AD3 !important;
+            }
+        }
+        }
+        .text-muted{
+            padding: 20px 0px 0px !important;
+            font-size: 20px;
+            color: #0A0A0A !important;
+            line-height: 32px;
+        }
+        .rotate-180{
+            img{
+                transform: rotate(45deg);
+            }
+        }
+    }
+   
+}

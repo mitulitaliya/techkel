@@ -1,0 +1,166 @@
+/*.work_that_speaks{
+    background: #F4F0EC;
+}
+.work_categorys{
+    margin: 0;
+    padding: 0;
+    display: flex;
+        flex-direction: column;
+        gap: 40px 0px;
+    li{
+        display: inline-block;
+        
+        a, button{
+            font-size: 22px;
+            font-weight: 500;
+            color: rgba($color: #0a0a0a, $alpha: 0.50);
+            text-decoration: none;
+            border: none;
+            background-color: transparent;
+            &.active{
+                color: rgba($color: #0a0a0a, $alpha: 1.0);
+            }
+        }
+    }
+}
+.product_info_text{
+    p{
+        font-size: 20px;
+        line-height: 32px;
+        color: #0a0a0a;
+    }
+}
+.work_portfolio{
+    border-radius: 16px;
+    overflow: hidden;
+    width: 100%;
+    min-height: 506px;
+    max-height: 506px;
+    overflow-y: auto;
+}
+
+// .project_section{
+//     overflow: hidden;
+//     .work_categorys{
+//         position: fixed;
+//         top: 80px;
+//         z-index: 1;
+//     }
+// }*/
+
+
+
+
+
+/*.work_that_speaks {
+  background: #F4F0EC;
+}
+
+.work_categorys {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px 0px;
+
+  // Default styles
+ // width: auto;
+ // position: static;
+ // top: auto;
+
+  // Scroll ke baad jo class add hogi, uska style
+  &.scrolled {
+    width: 60px !important;
+    position: relative !important;
+    top: 0 !important;
+  }
+}
+
+.work_categorys li {
+  display: inline-block;
+   white-space: nowrap;
+    margin-bottom: 10px;
+}
+
+.work_categorys li a {
+  font-size: 20px;
+  font-weight: 500;
+  color: rgba(10, 10, 10, 0.5);
+  text-decoration: none;
+}
+
+.work_categorys li a.active {
+  color: #0a0a0a;
+  
+}
+
+.product_info_text p {
+  font-size: 20px;
+  line-height: 32px;
+  color: #0a0a0a;
+}
+
+.work_portfolio {
+  border-radius: 16px;
+  overflow: hidden;
+  width: 100%;
+  min-height: 506px;
+  max-height: 506px;
+  overflow-y: auto;
+}*/
+
+
+
+.work_that_speaks {
+  background: #F4F0EC;
+}
+
+.work_categorys {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px 0px;
+  position: sticky;
+  top: 100px; // jitna bhi aapke header ka height ho, adjust karo yeh
+  max-height: calc(100vh - 100px); // viewport height minus header height
+
+  padding-right: 10px;
+
+  
+ 
+  }
+
+
+.work_categorys li {
+  display: inline-block;
+  white-space: nowrap;
+  margin-bottom: 10px;
+}
+
+.work_categorys li a {
+  font-size: 20px;
+  font-weight: 500;
+  color: rgba(10, 10, 10, 0.5);
+  text-decoration: none;
+}
+
+.work_categorys li a.active {
+  color: #0a0a0a;
+}
+
+.product_info_text p {
+  font-size: 20px;
+  line-height: 32px;
+  color: #0a0a0a;
+}
+
+.work_portfolio {
+  border-radius: 16px;
+  overflow: hidden;
+  width: 100%;
+  min-height: 506px;
+  max-height: 506px;
+  overflow-y: auto;
+}
+
